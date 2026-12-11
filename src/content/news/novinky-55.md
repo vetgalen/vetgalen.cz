@@ -8,39 +8,39 @@ Přejeme vám i našim pacientům šťastné a veselé a všecko nej do nového 
 
 <span class="bold">Jak budeme mít otevřeno?</span>
 
-<table class="table table-sm table-borderless text-nowrap w-auto">
+<table class="table table-sm table-borderless w-auto">
   <tbody>
     <tr>
-      <td>21. 12. 2026 (pondělí)</td>
-      <td class="text-center">normální provoz</td>
+      <td>21. 12. (pondělí)</td>
+      <td class="text-center text-nowrap">normální provoz</td>
     </tr>
     <tr>
-      <td>22. 12. 2026 (úterý)</td>
-      <td class="text-center">normální provoz</td>
+      <td>22. 12. (úterý)</td>
+      <td class="text-center text-nowrap">normální provoz</td>
     </tr>
     <tr>
-      <td class="bold">23. 12. 2026 (středa)</td>
-      <td class="bold text-center">9&mdash;12</td>
+      <td class="bold">23. 12. (středa)</td>
+      <td class="bold text-center text-nowrap">9&mdash;12</td>
     </tr>
     <tr>
-      <td class="bold text-danger">24. 12. 2026 (čtvrtek)</td>
-      <td class="bold text-danger text-center">zavřeno</td>
+      <td class="bold text-danger">24. 12. (čtvrtek)</td>
+      <td class="bold text-danger text-center text-nowrap">zavřeno</td>
     </tr>
     <tr>
-      <td class="bold text-danger">25. 12. 2026 (pátek)</td>
-      <td class="bold text-danger text-center">zavřeno</td>
+      <td class="bold text-danger">25. 12. (pátek)</td>
+      <td class="bold text-danger text-center text-nowrap">zavřeno</td>
     </tr>
     <tr>
-      <td class="bold">28. 12. 2026 (pondělí)</td>
-      <td class="bold text-center">9&mdash;12</td>
+      <td class="bold">28. 12. (pondělí)</td>
+      <td class="bold text-center text-nowrap">9&mdash;12</td>
     </tr>
     <tr>
-      <td class="bold">29. 12. 2026 (úterý)</td>
-      <td class="bold text-center">9&mdash;12</td>
+      <td class="bold">29. 12. (úterý)</td>
+      <td class="bold text-center text-nowrap">9&mdash;12</td>
     </tr>
     <tr>
-      <td class="bold text-danger">od 30. 12. 2026 (středa)</td>
-      <td class="bold text-danger text-center">zavřeno</td>
+      <td class="bold text-danger">od 30. 12. (středa)</td>
+      <td class="bold text-danger text-center text-nowrap">zavřeno</td>
     </tr>
   </tbody>
 </table>
